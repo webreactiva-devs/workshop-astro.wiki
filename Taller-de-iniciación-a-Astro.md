@@ -1,4 +1,3 @@
-# Taller de iniciación a Astro
 
 
 > Si eres malandriner, este es tu sitio para empezar con Astro
