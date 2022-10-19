@@ -42,9 +42,13 @@ Incluye la configuración del proyecto. Por defecto todo funciona pero hay algun
 
 Contiene las especificaciones de Typescript. No lo usaremos en este taller.
 
-----
 
-##💦 Para que lo resuelvas tú
+&nbsp;
+
+&nbsp;
+
+
+## 💦 Para que lo resuelvas tú
 
 Toca sudar un poquito. El primer ejercicio es muy sencillo.
 
@@ -58,11 +62,23 @@ Carga la página `https://localhost:3000/hola`
 
 ¡Has logrado el primer componente! 🥳
 
-----
+
+&nbsp;
+
+&nbsp;
+
+
 
 ## 🔍 Pistas para resolverlo
 
 - Documentación oficial: [Páginas de Astro]
+
+
+&nbsp;
+
+&nbsp;
+
+
 
 ## 🏁 Resolución
 
