@@ -56,7 +56,7 @@ Escribe dentro un saludo dentro de una etiqueta `<h1>`.
 
 Carga la página `https://localhost:3000/hola`
 
-¡Has logrado el primer componente!
+¡Has logrado el primer componente! 🥳
 
 ----
 
@@ -68,4 +68,4 @@ Carga la página `https://localhost:3000/hola`
 
 Puedes verla en la rama `step01`.
 
-Ahora ya estás listo para pasar al Paso 02.
+⚡️ Ahora ya estás listo para pasar al Paso 02.
