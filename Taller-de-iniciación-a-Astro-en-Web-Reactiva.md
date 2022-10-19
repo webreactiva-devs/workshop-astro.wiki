@@ -50,4 +50,4 @@ Astro 1.
 No :|
 
 
-¡Nos vemos pronto malandriners!
+>> Salta a [[Paso 1: Un mundo de carpetas (step01)|Paso 1: Un mundo de carpetas (step01)]]
