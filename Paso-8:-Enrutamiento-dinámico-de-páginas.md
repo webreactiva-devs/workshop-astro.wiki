@@ -58,7 +58,7 @@ Ahora, usando la función `getStaticPaths ` genera la existencia de las página
 
 ## 🏁 Resolución
 
-Puedes verla en la rama `step08`.
+Puedes verla en las ramas que empiezan por `step08`.
 
 ⚡️ Ahora ya estás listo para pasar al Paso 09.
 
