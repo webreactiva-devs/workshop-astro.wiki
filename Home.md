@@ -29,6 +29,7 @@ https://github.com/webreactiva-devs/workshop-astro
 Hemos creado un proyecto de prueba para ver que todo funcione. 
 
 - Haz una copia local de [este repositorio] usando `git clone` o descargando el código
+- **Pasa a la rama `start` con `git checkout start`.**
 - En tu ordenador, ejecuta `npm install` para cargar las dependencias. 
 - Lanza `npm run dev` y Astro te mostrará en consola el servidor local (suele ser localhost:3000)
 - Carga esa web y verás una bienvenida muy malandriner
