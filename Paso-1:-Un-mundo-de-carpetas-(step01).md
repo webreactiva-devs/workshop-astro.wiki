@@ -55,9 +55,9 @@ Toca sudar un poquito. El primer ejercicio es muy sencillo.
 
 Crea un fichero en la carpeta `src/pages` con el nombre `hola.astro`
 
-Escribe dentro un saludo dentro de una etiqueta `<h1>Hola malandriner!<h1>`.
+Escribe dentro un saludo dentro de una etiqueta `<h1>Hola malandriner!</h1>`.
 
-Carga la página `https://localhost:3000/hola` o `http://127.0.0.1:3000/`hola
+Carga la página `https://localhost:3000/hola` o `http://127.0.0.1:3000/hola`
 
 ¡Has logrado el primer componente! 🥳
 
