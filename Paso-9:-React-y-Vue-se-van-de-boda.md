@@ -132,7 +132,7 @@ Intenta inicializar el contador en un número cualquiera.
 
 ## 🏁 Resolución
 
-Puedes verla en la rama `step09`.
+Puedes verla en las ramas que empiezan por `step09`.
 
 ⚡️ Ahora ya estás listo para pasar al Paso 10.
 
