@@ -43,7 +43,7 @@ Primero crea un componente en `src/components` y llámalo `WelcomeMessage.astro`
 
 Dentro escribes el saludo.
 
-Ahora en `hola.astro` sustituyes `<h1>Hola malandriner!<h1>` por el componente.
+Ahora en `hola.astro` sustituyes `<h1>Hola malandriner!</h1>` por el componente.
 
 👀 Tendrás que importar el componente en la parte de JavaScript del `hola.astro` 
 
