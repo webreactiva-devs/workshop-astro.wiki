@@ -29,7 +29,7 @@ En `hola.astro` sería algo así:
 
 **Segunda parte para nota 🔝**
 
-A los aficionados al tapado de datos les estará saliendo espuma por la boca pensando que ese `name` puede ser un `string` o cualquier otra mandanga.
+A los aficionados al tipado de datos les estará saliendo espuma por la boca pensando que ese `name` puede ser un `string` o cualquier otra mandanga.
 
 Tienen razón.
 
