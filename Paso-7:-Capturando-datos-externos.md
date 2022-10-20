@@ -58,7 +58,7 @@ Por ejemplo repetir el código de captura de la parte anterior y capturar el `ra
 
 ## 🏁 Resolución
 
-Puedes verla en la rama `step07`.
+Puedes verla en las ramas que empiezan por `step07`.
 
 ⚡️ Ahora ya estás listo para pasar al Paso 08.
 
