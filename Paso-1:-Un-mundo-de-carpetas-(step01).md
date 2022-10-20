@@ -4,7 +4,7 @@ Si ya conoces Nuxt, Next, eleventy y otros sistemas de creación de webs verás 
 
 Si no es así, no pasa nada, porque es sencillo.
 
-👉 Para ver todo esto en detalle, está explicado en la documentación de Astro en castellano: [Estructura del proyecto]
+👉 Para ver todo esto en detalle, está explicado en la documentación de Astro en castellano: [Estructura del proyecto](https://docs.astro.build/es/core-concepts/project-structure/)
 
 📂 `src`
 
@@ -16,11 +16,11 @@ Los componentes son las mínimas partes de código reutilizabas.
 
 📂 `src/layouts`
 
-Componentes especiales que sirven como “envoltorios” de las páginas
+Componentes especiales con superpopderes que sirven como “envoltorios” de las páginas
 
 📂 `src/pages`
 
-Componentes especiales que sirven para crear las páginas del proyecto. Es el ❤️ de Astro.
+Componentes especiales con superpoderes que sirven para crear las páginas del proyecto. Es el ❤️ de Astro.
 
 📂 `src/styles`
 
@@ -43,10 +43,9 @@ Incluye la configuración del proyecto. Por defecto todo funciona pero hay algun
 Contiene las especificaciones de Typescript. No lo usaremos en este taller.
 
 
-&nbsp;
+|
 
-&nbsp;
-
+|
 
 ## 💦 Para que lo resuelvas tú
 
@@ -56,29 +55,27 @@ Toca sudar un poquito. El primer ejercicio es muy sencillo.
 
 Crea un fichero en la carpeta `src/pages` con el nombre `hola.astro`
 
-Escribe dentro un saludo dentro de una etiqueta `<h1>`.
+Escribe dentro un saludo dentro de una etiqueta `<h1>Hola malandriner!<h1>`.
 
-Carga la página `https://localhost:3000/hola`
+Carga la página `https://localhost:3000/hola` o `http://127.0.0.1:3000/`hola
 
 ¡Has logrado el primer componente! 🥳
 
-
-&nbsp;
-
-&nbsp;
+👀 ¿Te salen caracteres raros en la pantalla al cargar la página de `/hola`? No te preocupes, luego veremos cómo solucionarlo.
 
 
+|
+
+|
 
 ## 🔍 Pistas para resolverlo
 
-- Documentación oficial: [Páginas de Astro]
+- Documentación oficial: [Páginas de Astro](https://docs.astro.build/es/core-concepts/astro-pages/#p%C3%A1ginas-de-astro)
 
 
-&nbsp;
+|
 
-&nbsp;
-
-
+|
 
 ## 🏁 Resolución
 
